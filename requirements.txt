@@ -1,0 +1,9 @@
+numpy
+pandas
+PyYAML
+requests
+chromadb
+sentence-transformers
+pdfplumber
+nbformat
+jupyterlab

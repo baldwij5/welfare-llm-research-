@@ -1,0 +1,5 @@
+retrieval:
+  chunk_size: 1000
+  chunk_overlap: 200
+  embedding_model: "all-MiniLM-L6-v2"
+  top_k: 6

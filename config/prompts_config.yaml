@@ -1,0 +1,4 @@
+prompts:
+  system_prompt_file: "prompts/system_prompts.md"
+  analysis_prompt_file: "prompts/analysis_prompts.md"
+  theory_prompt_file: "prompts/theory_prompts.md"
